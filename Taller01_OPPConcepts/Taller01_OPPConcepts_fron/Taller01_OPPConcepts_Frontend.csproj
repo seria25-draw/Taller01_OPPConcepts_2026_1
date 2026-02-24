@@ -7,4 +7,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Taller01_OPPConcepts_Backend\Taller01_OPPConcepts_Backend.csproj" />
+  </ItemGroup>
+
 </Project>
