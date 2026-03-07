@@ -30,5 +30,21 @@
       <FileName>SalaryEmployee.cs</FileName>
     </TypeIdentifier>
   </Class>
+  <Class Name="Taller01_OPPConcepts_Backend.HourlyEmployee">
+    <Position X="9" Y="4.5" Width="1.5" />
+    <InheritanceLine Type="Taller01_OPPConcepts_Backend.Employee" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="6.25" Y="2" />
+        <Point X="6.625" Y="2" />
+        <Point X="6.625" Y="4.125" />
+        <Point X="9.75" Y="4.125" />
+        <Point X="9.75" Y="4.5" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AIAABAAAAAAAAAAEAAgAAAAAAABEAAAIAAAAAAAAAAE=</HashCode>
+      <FileName>HourlyEmployee.cs</FileName>
+    </TypeIdentifier>
+  </Class>
   <Font Name="Segoe UI" Size="9" />
 </ClassDiagram>
