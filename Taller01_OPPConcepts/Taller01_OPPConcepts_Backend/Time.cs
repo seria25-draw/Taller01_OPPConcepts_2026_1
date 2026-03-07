@@ -7,8 +7,7 @@ namespace Taller01_OPPConcepts_Backend;
         private int _millisecond;
         private int _minute;
         private int _second;
-
-
+    
     //constructores
     public Time()
     {

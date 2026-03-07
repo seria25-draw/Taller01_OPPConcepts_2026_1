@@ -1,18 +1,27 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="Taller01_OPPConcepts_Backend.Date">
-    <Position X="5" Y="2" Width="1.75" />
+    <Position X="4.5" Y="3.75" Width="1.75" />
     <TypeIdentifier>
       <HashCode>AAAAAAkAJAAAAAAEAAEAAAMAAAAAAAAEEAAAACAAAAA=</HashCode>
       <FileName>Date.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="Taller01_OPPConcepts_Backend.Time">
-    <Position X="2" Y="0.75" Width="2.25" />
+  <Class Name="Taller01_OPPConcepts_Backend.Employee">
+    <Position X="4.75" Y="0.5" Width="1.5" />
+    <AssociationLine Name="HireDate" Type="Taller01_OPPConcepts_Backend.Date">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-0.857" Y="0.135" />
+      </MemberNameLabel>
+    </AssociationLine>
     <TypeIdentifier>
-      <HashCode>AAIACAAAAACEACAEAAAgAAIEAEAIACIABAAAAAAwAgA=</HashCode>
-      <FileName>Time.cs</FileName>
+      <HashCode>ABACAEAAAAAAAAAEEAAAAAAAACAAAAAIAAAAAAAAAAg=</HashCode>
+      <FileName>Employee.cs</FileName>
     </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="BornDate" />
+      <Property Name="HireDate" />
+    </ShowAsAssociation>
   </Class>
   <Font Name="Segoe UI" Size="9" />
 </ClassDiagram>
