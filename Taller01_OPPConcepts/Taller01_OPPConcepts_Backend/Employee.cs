@@ -6,7 +6,7 @@ namespace Taller01_OPPConcepts_Backend;
 
 public abstract class Employee
 {
-    protected Employee(int id, string firstName, string lastName, bool isActive, Date bornDate, Date hireDate)
+    public Employee(int id, string firstName, string lastName, bool isActive, Date bornDate, Date hireDate)
     {
         Id = id;
         FirstName = firstName;
