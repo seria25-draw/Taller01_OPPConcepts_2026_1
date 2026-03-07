@@ -49,6 +49,11 @@ try
     var employee6 = new CommisionEmployee(4040, "Luis", "Martinez", true, new Date(1988, 12, 5), new Date(2019, 4, 20), 0.10f, 8000000);
     employees.Add(employee6);
 
+    var employee7 = new BaseCommisionEmployee(4040, "Luis", "Martinez", true, new Date(1988, 12, 5), new Date(2019, 4, 20), 0.015f, 25000000, 550000);
+    employees.Add(employee7);
+    var employee8 = new BaseCommisionEmployee(5050, "Sofia", "Ramirez", true, new Date(1992, 7, 25), new Date(2022, 2, 10), 0.02f, 0, 550000);
+    employees.Add(employee8);
+
     foreach (var employee in employees)
     {
         Console.WriteLine(new string('-', 47));
