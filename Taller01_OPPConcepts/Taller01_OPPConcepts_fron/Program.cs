@@ -43,7 +43,12 @@ try
     employees.Add(employee3);
     var employee4 = new HourlyEmployee(2020, "Carlos", "Lopez", true, new Date(1995, 8, 20), new Date(2021, 6, 15), 10000, 112);
     employees.Add(employee4);
-    
+
+    var employee5 = new CommisionEmployee(3030, "Ana", "Gomez", true, new Date(1985, 3, 10), new Date(2018, 9, 1), 0.03f, 5000000);
+    employees.Add(employee5);
+    var employee6 = new CommisionEmployee(4040, "Luis", "Martinez", true, new Date(1988, 12, 5), new Date(2019, 4, 20), 0.10f, 8000000);
+    employees.Add(employee6);
+
     foreach (var employee in employees)
     {
         Console.WriteLine(new string('-', 47));
